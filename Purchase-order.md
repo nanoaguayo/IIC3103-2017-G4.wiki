@@ -9,6 +9,7 @@ get '/purchase_orders/:id'
 ### Create new purchase order
 
 put '/purchase_orders'
+
 params= {
 * channel: ftp, b2p or b2b
 * supplier: Who must supply the items
