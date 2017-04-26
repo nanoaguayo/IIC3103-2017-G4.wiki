@@ -8,17 +8,11 @@ get '/purchase_orders/:id'
 
 ### Create new purchase order
 
-put '/purchase_orders'
+put '/purchase_orders/:id'
 
 params= {
-* channel: ftp, b2p or b2b
-* supplier: Who must supply the items
-* client: Buyer
-* sku: Product to buy
-* quantity: How much do the client needs to buy
-* unitPrice: Price accorded per item
-* deadline: Date to deliver
-* notes (optinal): More info about the request 
+* payment_method: How it is going to be paid the order
+* payment_option: More information about the payment (credit information for example)
 }
 
 ### Mark purchase order as accepted (:id)
