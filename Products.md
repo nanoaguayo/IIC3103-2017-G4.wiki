@@ -1,4 +1,4 @@
-How to request our product list:
+How to request the product list:
 
 GET '/products'
 
