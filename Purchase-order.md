@@ -13,6 +13,7 @@ put '/purchase_orders/:id'
 params= {
 * payment_method: How it is going to be paid the order
 * payment_option: More information about the payment (credit information for example)
+
 }
 
 ### Mark purchase order as accepted (:id)
